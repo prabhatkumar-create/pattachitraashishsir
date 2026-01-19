@@ -1,0 +1,1803 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<title>Pattachitra - Buy Art &amp; Paintings Online | Get 15% Off</title>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="format-detection" content="telephone=no">
+	<meta name="apple-mobile-web-app-capable" content="yes">
+	<meta name="author" content="">
+	<meta name="keywords" content="">
+	<meta name="description" content="">
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+		integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+		integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+		crossorigin="anonymous"></script>
+	<link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" rel="stylesheet"
+		integrity="sha384-4bw+/aepP/YC94hEpVNVgiZdgIC5+VKNBQNGCHeKRQN+PtmoHDEXuppvnDJzQIu9" crossorigin="anonymous">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+	<link rel="stylesheet" type="text/css" href="css/normalize.css">
+	<link rel="stylesheet" type="text/css" href="icomoon/icomoon.css">
+	<link rel="stylesheet" type="text/css" href="css/vendor.css">
+	<link rel="stylesheet" type="text/css" href="style.css">
+	<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+
+</head>
+
+<body data-bs-spy="scroll" data-bs-target="#header" tabindex="0">
+
+	<div id="header-wrap">
+
+
+		<style>
+			/* 2x2 grid fixed */
+			.about-images {
+				display: grid;
+				grid-template-columns: repeat(2, 1fr);
+				gap: 12px;
+			}
+
+			/* Image wrapper ensures display */
+			.about-images div {
+				width: 100%;
+				height: 220px;
+				overflow: hidden;
+				border-radius: 10px;
+			}
+
+			/* Images always show */
+			.about-images img {
+				width: 100%;
+				height: 100%;
+				object-fit: cover;
+				display: block;
+			}
+
+			/* Titles */
+			.section-title {
+				font-size: 32px;
+				font-weight: 700;
+				margin-bottom: 15px;
+			}
+
+			.divider::after {
+				content: "";
+				width: 70px;
+				height: 3px;
+				background: #000;
+				display: block;
+				margin-top: 6px;
+			}
+
+			/* Paragraph */
+			.item-title {
+				font-size: 20px;
+				font-weight: 600;
+				margin-bottom: 12px;
+			}
+
+			/* Button */
+			.btn-accent-arrow {
+				display: inline-block;
+				padding: 10px 22px;
+				background: rgb(228, 76, 76);
+				color: #fff;
+				border-radius: 25px;
+				text-decoration: none;
+				font-weight: 600;
+			}
+
+			.btn-accent-arrow:hover {
+				background: #900;
+			}
+
+			/* Responsive */
+			@media (max-width: 768px) {
+				.about-images div {
+					height: 160px;
+				}
+			}
+		</style>
+
+
+		<style>
+			.marquee-box {
+				font-size: 20px;
+				font-weight: 600;
+				display: flex;
+				justify-content: center;
+				align-items: center;
+				border-radius: 5px;
+			}
+
+			.marquee-box marquee {
+				color: rgb(92, 56, 56);
+				text-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
+				font-family: "Poppins", sans-serif;
+				letter-spacing: .7px;
+			}
+		</style>
+
+		<!-- slider content here  -->
+		<!-- HERO SLIDER -->
+		<style>
+			.hero-slider-custom {
+				position: relative;
+				width: 100%;
+				height: 90vh;
+				overflow: hidden;
+				font-family: 'Poppins', sans-serif;
+			}
+
+			/* slides */
+			.hero-slide {
+				position: absolute;
+				inset: 0;
+				opacity: 0;
+				transition: opacity 1.2s ease, transform 1.8s ease;
+				transform: scale(1.1);
+			}
+
+			.hero-slide.active {
+				opacity: 1;
+				transform: scale(1);
+				z-index: 1;
+			}
+
+			.hero-slide img {
+				width: 100%;
+				height: 100%;
+				object-fit: cover;
+			}
+
+			/* dark overlay */
+			.hero-slide::after {
+				content: "";
+				position: absolute;
+				inset: 0;
+				background: linear-gradient(to bottom, rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.15));
+			}
+
+			/* content box */
+			.hero-content {
+				position: absolute;
+				left: 8%;
+				bottom: 20%;
+				color: #fff;
+				z-index: 2;
+				padding: 25px 30px;
+				backdrop-filter: blur(12px);
+				background: rgba(255, 255, 255, 0.08);
+				border-left: 4px solid #00e0ff;
+				border-radius: 8px;
+				max-width: 520px;
+			}
+
+			.hero-content h1 {
+				font-size: 50px;
+				margin: 0 0 10px;
+				font-weight: 600;
+			}
+
+			.hero-content p {
+				font-size: 18px;
+				opacity: 0.9;
+				margin: 0;
+			}
+
+			/* dots */
+			.hero-dots {
+				position: absolute;
+				bottom: 25px;
+				left: 50%;
+				transform: translateX(-50%);
+				display: flex;
+				gap: 10px;
+				z-index: 5;
+			}
+
+			.hero-dots span {
+				width: 12px;
+				height: 12px;
+				border-radius: 50%;
+				background: rgba(255, 255, 255, 0.5);
+				cursor: pointer;
+				transition: 0.3s;
+			}
+
+			.hero-dots span.active {
+				background: #00eaff;
+				transform: scale(1.3);
+			}
+
+			/* mobile */
+			@media (max-width: 768px) {
+				.hero-slider-custom {
+					height: 70vh;
+				}
+
+				.hero-content {
+					padding: 15px 20px;
+					max-width: 85%;
+				}
+
+				.hero-content h1 {
+					font-size: 28px;
+				}
+
+				.hero-content p {
+					font-size: 14px;
+				}
+			}
+		</style>
+
+		<!-- marquee content started from here  -->
+		<div class="top-content">
+			<div class="pt-2 pb-2 marquee-box">
+				<marquee behavior="scroll" direction="left" scrollamount="6">
+					Buy Paintings Online for Home & Offices | Canvas Prints, Portraits & Frames |
+					Modern Art at Affordable Prices | Custom Painting Requests Accepted |
+					Fast Shipping Across India
+				</marquee>
+			</div>
+		</div>
+
+
+		<header id="header">
+			<div class="container-fluid">
+				<div class="row">
+
+					<!-- LOGO -->
+					<div class="col-md-1 d-flex align-items-center justify-content-center">
+						<div class="main-logo">
+
+
+							<a href="index.html">
+								<!-- <img src="images/logo1.png" alt="logo"
+									style="width: 100px; height: 70px; scale: 1.2; object-fit: cover;"> -->
+							</a>
+						</div>
+					</div>
+
+					<!-- NAVIGATION -->
+					<div class="col-md-11">
+						<nav id="navbar">
+							<div class="main-menu stellarnav"
+								style="min-height: 10vh; display: flex; align-items: center; justify-content: end;">
+
+								<ul class="menu-list">
+
+									<li class="menu-item">
+										<a href="index.html">Home</a>
+									</li>
+
+									<!-- SHOP DROPDOWN -->
+									<li class="menu-item has-sub">
+										<a href="#" class="nav-link">Shop</a>
+										<ul>
+											<li><a href="Pattachitra.html">Pattachitra</a></li>
+											<li><a href="wall-plates.html">Wall Plates</a></li>
+											<li><a href="cow-head.html">Cow Head</a></li>
+											<li><a href="utility.html">Utility</a></li>
+											<li><a href="idol.html">Idol</a></li>
+											<li><a href="name-plate.html">Name Plate</a></li>
+										</ul>
+									</li>
+
+									<li class="menu-item">
+										<a href="sareee.html" class="nav-link">Premium Handmade Saree</a>
+									</li>
+
+									<li class="menu-item">
+										<a href="about.html" class="nav-link">About Us</a>
+									</li>
+
+									<li class="menu-item">
+										<a href="contact.html" class="nav-link">Contact</a>
+									</li>
+
+								</ul>
+
+								<!-- HAMBURGER MENU -->
+								<div class="hamburger">
+									<span class="bar"></span>
+									<span class="bar"></span>
+									<span class="bar"></span>
+								</div>
+
+							</div>
+						</nav>
+					</div>
+
+				</div>
+			</div>
+		</header>
+
+
+		<!-- Carousel / Slideshow start from here  -->
+		<div class="hero-slider-custom">
+
+			<!-- Slide 1 -->
+			<div class="hero-slide active">
+				<img src="https://images.unsplash.com/photo-1582555172866-f73bb12a2ab3?q=80&w=1920">
+				<div class="hero-content">
+					<h1>Pattachitra Art</h1>
+					<p>Original, Handcrafted Heritage of Odisha</p>
+				</div>
+			</div>
+
+			<!-- Slide 2 -->
+			<div class="hero-slide">
+				<img src="https://images.unsplash.com/photo-1604147706283-d7119b5b822c?q=80&w=1920">
+				<div class="hero-content">
+					<h1>Art That Speaks</h1>
+					<p>Ancient Stories · Natural Colors</p>
+				</div>
+			</div>
+
+			<!-- Slide 3 -->
+			<div class="hero-slide">
+				<img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?q=80&w=1920">
+				<div class="hero-content">
+					<h1>Cultural Legacy</h1>
+					<p>Master Artists · Timeless Craft</p>
+				</div>
+			</div>
+
+			<!-- dots -->
+			<div class="hero-dots"></div>
+
+		</div>
+
+
+
+
+
+		<!-- Art Gallery card section -->
+		<section>
+			<div class="container">
+
+				<div class="section-header align-center mt-5">
+					<div class="title">
+						<span>Explore Curated Intricate Art Styles</span>
+					</div>
+					<h2 class="section-title section-title2">Art Gallery</h2>
+				</div>
+				<div class="collection-container row">
+					<!-- Card 1 -->
+					<div class="col-md-4">
+						<div class="collection-card mb-4">
+							<img src="./images/pattachitra02.jpg" alt="Pichwai Collection">
+							<div class="collection-title" style="text-transform: uppercase;">cow head collection</div>
+							<a href="cow-head.html" class="explore-btn">EXPLORE</a>
+						</div>
+					</div>
+					<!-- Card 2 -->
+					<div class="col-md-4">
+						<div class="collection-card mb-4">
+							<img src="./images/pattachitra03.jpg" alt="Bharath Vaidyanathan">
+							<div class="collection-title">TRIBAL FOLK THEMES</div>
+							<a href="#" class="explore-btn">EXPLORE</a>
+						</div>
+					</div>
+					<!-- Card 3 -->
+					<div class="col-md-4">
+						<div class="collection-card mb-4">
+							<img src="./images/pattachitra04.jpg" alt="Kalamkari Collection">
+							<div class="collection-title" style="text-transform: uppercase;">Wall plates collection
+							</div>
+							<a href="wall-plates.html" class="explore-btn">EXPLORE</a>
+						</div>
+					</div>
+					<!-- Card 4 -->
+					<div class="col-md-4">
+						<div class="collection-card mb-4">
+							<img src="./images/pattachitra05.jpg" alt="Madhubani Collection">
+							<div class="collection-title" style="text-transform: uppercase;">Idol Collection</div>
+							<a href="idol.html" class="explore-btn">EXPLORE</a>
+						</div>
+					</div>
+					<!-- Card 5 -->
+					<div class="col-md-4">
+						<div class="collection-card mb-4">
+							<img src="./images/pattachitra12.jpg" alt="Warli Collection">
+							<div class="collection-title" style="text-transform: uppercase;">saree collection</div>
+							<a href="sareee.html" class="explore-btn">EXPLORE</a>
+						</div>
+					</div>
+					<!-- Card 6 -->
+					<div class="col-md-4">
+						<div class="collection-card mb-4">
+							<img src="./images/gond art.jpg" alt="Gond Collection">
+							<div class="collection-title">GOND ART COLLECTION</div>
+							<a href="#" class="explore-btn">EXPLORE</a>
+						</div>
+					</div>
+					<!-- Card 7 -->
+
+					<!-- Card 8 -->
+
+					<!-- Card 9 -->
+				</div>
+			</div>
+		</section>
+
+
+		<!-- 4 hoverable image -->
+		<section id="best-selling" class="leaf-pattern-overlay py-5">
+			<div class="container">
+				<div class="row justify-content-center">
+					<div class="col-md-10">
+						<div class="row align-items-center">
+
+							<!-- IMAGE GRID -->
+							<div class="col-md-6 mb-4 mb-md-0">
+								<div class="about-images">
+									<div><img src="https://pbs.twimg.com/media/FBOsbNPVUAE0Bcr?format=jpg&name=large"
+											alt=""></div>
+									<div><img
+											src="https://coshal.com/cdn/shop/files/Lord_Krishna_Wooden_Wall_Plate_Handpainted_Pattachitra_Art_Wall_Decor_Coshal_OD54_1.png?v=1700928152&width=533"
+											alt=""></div>
+									<div><img
+											src="https://craftzndecor.com/cdn/shop/files/Screenshot2024-07-13054652.png?v=1720829975"
+											alt=""></div>
+									<div><img
+											src="https://i.pinimg.com/736x/19/c6/1b/19c61b413c4d0faf4b8241f22e535438.jpg"
+											alt=""></div>
+								</div>
+							</div>
+
+							<!-- TEXT BLOCK -->
+							<div class="col-md-6">
+								<h2 class="section-title divider">Best Seller Showcase</h2>
+								<h3 class="item-title">Get FLAT 15% Off | UseCode: BIMBA15</h3>
+								<p>
+									Shop Our Bestsellers Art & Paintings Collection with 4.5+ Avg Ratings and more than
+									<strong>5000+ Orders & Happy Customers.</strong>
+								</p>
+								<a href="#" class="btn-accent-arrow">Shop it now →</a>
+							</div>
+
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+
+
+
+
+
+		<!-- Our Categories html code  -->
+		<section id="popular-books" class="bookshelf py-5 my-5">
+			<div class="container">
+				<div class="row">
+					<div class="col-md-12">
+
+						<div class="section-header align-center">
+							<div class="title">
+								<span>Some quality items</span>
+							</div>
+							<h2 class="section-title">Our Categories</h2>
+						</div>
+
+						<ul class="tabs">
+							<li data-tab-target="#all-genre" class="active tab">All </li>
+							<li data-tab-target="#business" class="tab">Pattachitra</li>
+							<li data-tab-target="#technology" class="tab">Wall Plates</li>
+							<li data-tab-target="#romantic" class="tab">Cow Head</li>
+							<li data-tab-target="#adventure" class="tab">Utility </li>
+							<li data-tab-target="#fictional" class="tab">Idol</li>
+							<li data-tab-target="#fictiona" class="tab">Name Plate</li>
+						</ul>
+
+						<div class="tab-content">
+							<div id="all-genre" data-tab-content class="active">
+								<div class="row">
+
+									<div class="col-md-3">
+										<div class="product-item">
+											<figure class="product-style">
+												<img src="./images/pattachitra13.jpg" alt="Books" class="product-item">
+												<button class="add-to-cart" onclick="shareOnWhatsApp(this)"
+													data-name="Portrait Photography" data-author="Adam Silber"
+													data-price="₹40.00"
+													data-image="https://thebimba.com/collections/bestseller-showcase/products/the-jagannath-darbar-pattachitra-indian-art-painting">
+													Add to Cart
+												</button>
+											</figure>
+											<figcaption>
+												<h3>Portrait photography</h3>
+												<span>Adam Silber</span>
+												<div class="item-price">₹1000.00</div>
+											</figcaption>
+										</div>
+									</div>
+
+									<div class="col-md-3">
+										<div class="product-item">
+											<figure class="product-style">
+												<img src="./images/pattachitra04.jpg" alt="Books" class="product-item">
+												<button class="add-to-cart" onclick="shareOnWhatsApp(this)"
+													data-name="Portrait Photography" data-author="Adam Silber"
+													data-price="₹40.00"
+													data-image="https://yourdomain.com/images/portrait.jpg">
+													Add to Cart
+												</button>
+											</figure>
+											<figcaption>
+												<h3>Once upon a time</h3>
+												<span>Klien Marry</span>
+												<div class="item-price">₹1000.00</div>
+											</figcaption>
+										</div>
+									</div>
+
+									<div class="col-md-3">
+										<div class="product-item">
+											<figure class="product-style">
+												<img src="./images/pattachitra05.jpg" alt="Books" class="product-item">
+												<button class="add-to-cart" onclick="shareOnWhatsApp(this)"
+													data-name="Once upon a time" data-author="Klien Marry"
+													data-price="₹35.00"
+													data-image="https://yourdomain.com/images/portrait.jpg">
+													Add to Cart
+												</button>
+											</figure>
+											<figcaption>
+												<h3>Tips of simple lifestyle</h3>
+												<span>Bratt Smith</span>
+												<div class="item-price">₹1000.00</div>
+											</figcaption>
+										</div>
+									</div>
+
+									<div class="col-md-3">
+										<div class="product-item">
+											<figure class="product-style">
+												<img src="./images/pattachitra03.jpg" alt="Books" class="product-item">
+												<button class="add-to-cart" onclick="shareOnWhatsApp(this)"
+													data-name="Once upon a time" data-author="Klien Marry"
+													data-price="₹35.00"
+													data-image="https://yourdomain.com/images/portrait.jpg">
+													Add to Cart
+												</button>
+											</figure>
+											<figcaption>
+												<h3>Just felt from outside</h3>
+												<span>Nicole Wilson</span>
+												<div class="item-price">₹1000.00</div>
+											</figcaption>
+										</div>
+									</div>
+
+								</div>
+								<div class="row">
+
+									<div class="col-md-3">
+										<div class="product-item">
+											<figure class="product-style">
+												<img src="images/pattachitra11.jpg" alt="Books" class="product-item">
+												<button class="add-to-cart" onclick="shareOnWhatsApp(this)"
+													data-name="Once upon a time" data-author="Klien Marry"
+													data-price="₹35.00"
+													data-image="https://yourdomain.com/images/portrait.jpg">
+													Add to Cart
+												</button>
+											</figure>
+											<figcaption>
+												<h3>Peaceful Enlightment</h3>
+												<span>Marmik Lama</span>
+												<div class="item-price">₹1000.00</div>
+											</figcaption>
+										</div>
+									</div>
+
+									<div class="col-md-3">
+										<div class="product-item">
+											<figure class="product-style">
+												<img src="https://www.zwende.com/cdn/shop/products/5-1_77971008-dd2c-44d4-a24e-defc82f13a44.jpg?v=1638882550"
+													alt="Books" class="product-item">
+												<button class="add-to-cart" onclick="shareOnWhatsApp(this)"
+													data-name="Once upon a time" data-author="Klien Marry"
+													data-price="₹35.00"
+													data-image="https://yourdomain.com/images/portrait.jpg">
+													Add to Cart
+												</button>
+											</figure>
+											<figcaption>
+												<h3>Great travel at desert</h3>
+												<span>Sanchit Howdy</span>
+												<div class="item-price">₹1000.00</div>
+											</figcaption>
+										</div>
+									</div>
+
+									<div class="col-md-3">
+										<div class="product-item">
+											<figure class="product-style">
+												<img src="./images/pattachitra12.jpg" alt="Books" class="product-item">
+												<button class="add-to-cart" onclick="shareOnWhatsApp(this)"
+													data-name="Once upon a time" data-author="Klien Marry"
+													data-price="₹35.00"
+													data-image="https://yourdomain.com/images/portrait.jpg">
+													Add to Cart
+												</button>
+											</figure>
+											<figcaption>
+												<h3>Life among the pirates</h3>
+												<span>Armor Ramsey</span>
+												<div class="item-price">₹1000.00</div>
+											</figcaption>
+										</div>
+									</div>
+
+									<div class="col-md-3">
+										<div class="product-item">
+											<figure class="product-style">
+												<img src="https://i.pinimg.com/736x/4a/5b/b5/4a5bb51c34e17c396304d2a7086563bb.jpg"
+													alt="Books" class="product-item">
+												<button class="add-to-cart" onclick="shareOnWhatsApp(this)"
+													data-name="Once upon a time" data-author="Klien Marry"
+													data-price="₹35.00"
+													data-image="https://yourdomain.com/images/portrait.jpg">
+													Add to Cart
+												</button>
+											</figure>
+											<figcaption>
+												<h3>Simple way of piece life</h3>
+												<span>Armor Ramsey</span>
+												<div class="item-price">₹1000.00</div>
+											</figcaption>
+										</div>
+									</div>
+
+								</div>
+
+							</div>
+							<div id="business" data-tab-content>
+								<div class="row">
+									<div class="col-md-3">
+										<div class="product-item">
+											<figure class="product-style">
+												<img src="https://www.pmfias.com/wp-content/uploads/2024/05/Picture-1-768x542.jpeg"
+													alt="Books" class="product-item">
+												<button class="add-to-cart" onclick="shareOnWhatsApp(this)"
+													data-name="Once upon a time" data-author="Klien Marry"
+													data-price="₹35.00"
+													data-image="https://yourdomain.com/images/portrait.jpg">
+													Add to Cart
+												</button>
+											</figure>
+											<figcaption>
+												<h3>Peaceful Enlightment</h3>
+												<span>Marmik Lama</span>
+												<div class="item-price">₹1000.00</div>
+											</figcaption>
+										</div>
+									</div>
+
+									<div class="col-md-3">
+										<div class="product-item">
+											<figure class="product-style">
+												<img src="https://www.artisansoul.in/cdn/shop/products/1_0012s_0006_DSC01208.jpg?v=1613378128"
+													alt="Books" class="product-item">
+												<button class="add-to-cart" onclick="shareOnWhatsApp(this)"
+													data-name="Once upon a time" data-author="Klien Marry"
+													data-price="₹35.00"
+													data-image="https://yourdomain.com/images/portrait.jpg">
+													Add to Cart
+												</button>
+											</figure>
+											<figcaption>
+												<h3>Great travel at desert</h3>
+												<span>Sanchit Howdy</span>
+												<div class="item-price">₹1000.00</div>
+											</figcaption>
+										</div>
+									</div>
+
+									<div class="col-md-3">
+										<div class="product-item">
+											<figure class="product-style">
+												<img src="https://www.theatrang.com/cdn/shop/files/Krishna_Raaleela_Black_Frame.jpg?v=1731671085&width=533"
+													alt="Books" class="product-item">
+												<button class="add-to-cart" onclick="shareOnWhatsApp(this)"
+													data-name="Once upon a time" data-author="Klien Marry"
+													data-price="₹35.00"
+													data-image="https://yourdomain.com/images/portrait.jpg">
+													Add to Cart
+												</button>
+											</figure>
+											<figcaption>
+												<h3>Life among the pirates</h3>
+												<span>Armor Ramsey</span>
+												<div class="item-price">₹1000.00</div>
+											</figcaption>
+										</div>
+									</div>
+
+									<div class="col-md-3">
+										<div class="product-item">
+											<figure class="product-style">
+												<img src="https://indyhaat.co.in/wp-content/uploads/2023/05/9-1-1.jpg"
+													alt="Books" class="product-item">
+												<button class="add-to-cart" onclick="shareOnWhatsApp(this)"
+													data-name="Once upon a time" data-author="Klien Marry"
+													data-price="₹35.00"
+													data-image="https://yourdomain.com/images/portrait.jpg">
+													Add to Cart
+												</button>
+											</figure>
+											<figcaption>
+												<h3>Simple way of piece life</h3>
+												<span>Armor Ramsey</span>
+												<div class="item-price">₹1000.00</div>
+											</figcaption>
+										</div>
+									</div>
+
+								</div>
+							</div>
+
+							<div id="technology" data-tab-content>
+								<div class="row">
+									<div class="col-md-3">
+										<div class="product-item">
+											<figure class="product-style">
+												<img src="https://tvami.com/cdn/shop/products/TSCPWDRA0044_700x700.jpg?v=1623411577"
+													alt="Books" class="product-item">
+												<button class="add-to-cart" onclick="shareOnWhatsApp(this)"
+													data-name="Once upon a time" data-author="Klien Marry"
+													data-price="₹35.00"
+													data-image="https://yourdomain.com/images/portrait.jpg">
+													Add to Cart
+												</button>
+											</figure>
+											<figcaption>
+												<h3>Peaceful Enlightment</h3>
+												<span>Marmik Lama</span>
+												<div class="item-price">₹1000.00</div>
+											</figcaption>
+										</div>
+									</div>
+
+									<div class="col-md-3">
+										<div class="product-item">
+											<figure class="product-style">
+												<img src="https://trovecraftindia.com/cdn/shop/files/PattachitraGreenGanehsa.jpg?v=1746177684"
+													alt="Books" class="product-item">
+												<button class="add-to-cart" onclick="shareOnWhatsApp(this)"
+													data-name="Once upon a time" data-author="Klien Marry"
+													data-price="₹35.00"
+													data-image="https://yourdomain.com/images/portrait.jpg">
+													Add to Cart
+												</button>
+											</figure>
+											<figcaption>
+												<h3>Great travel at desert</h3>
+												<span>Sanchit Howdy</span>
+												<div class="item-price">₹1000.00</div>
+											</figcaption>
+										</div>
+									</div>
+
+									<div class="col-md-3">
+										<div class="product-item">
+											<figure class="product-style">
+												<img src="https://tvami.com/cdn/shop/products/cheriyal5_1024x1024.png?v=1670400355"
+													alt="Books" class="product-item">
+												<button class="add-to-cart" onclick="shareOnWhatsApp(this)"
+													data-name="Once upon a time" data-author="Klien Marry"
+													data-price="₹35.00"
+													data-image="https://yourdomain.com/images/portrait.jpg">
+													Add to Cart
+												</button>
+											</figure>
+											<figcaption>
+												<h3>Life among the pirates</h3>
+												<span>Armor Ramsey</span>
+												<div class="item-price">₹1000.00</div>
+											</figcaption>
+										</div>
+									</div>
+
+									<div class="col-md-3">
+										<div class="product-item">
+											<figure class="product-style">
+												<img src="https://tvami.com/cdn/shop/products/TSCPWDRA0033_700x700.jpg?v=1623411220"
+													alt="Books" class="product-item">
+												<button class="add-to-cart" onclick="shareOnWhatsApp(this)"
+													data-name="Once upon a time" data-author="Klien Marry"
+													data-price="₹35.00"
+													data-image="https://yourdomain.com/images/portrait.jpg">
+													Add to Cart
+												</button>
+											</figure>
+											<figcaption>
+												<h3>Simple way of piece life</h3>
+												<span>Armor Ramsey</span>
+												<div class="item-price">₹1000.00</div>
+											</figcaption>
+										</div>
+									</div>
+								</div>
+							</div>
+
+							<div id="romantic" data-tab-content>
+								<div class="row">
+									<div class="col-md-3">
+										<div class="product-item">
+											<figure class="product-style">
+												<img src="https://amplehandicraft.com/wp-content/uploads/2024/05/Photoroom-20240716_082505.jpg"
+													alt="Books" class="product-item">
+												<button class="add-to-cart" onclick="shareOnWhatsApp(this)"
+													data-name="Once upon a time" data-author="Klien Marry"
+													data-price="₹35.00"
+													data-image="https://yourdomain.com/images/portrait.jpg">
+													Add to Cart
+												</button>
+											</figure>
+											<figcaption>
+												<h3>Peaceful Enlightment</h3>
+												<span>Marmik Lama</span>
+												<div class="item-price">₹1000.00</div>
+											</figcaption>
+										</div>
+									</div>
+
+									<div class="col-md-3">
+										<div class="product-item">
+											<figure class="product-style">
+												<img src="https://barehand.in/wp-content/uploads/2023/03/BLUE-RED-COW-HEAD-1.jpg"
+													alt="Books" class="product-item">
+												<button class="add-to-cart" onclick="shareOnWhatsApp(this)"
+													data-name="Once upon a time" data-author="Klien Marry"
+													data-price="₹35.00"
+													data-image="https://yourdomain.com/images/portrait.jpg">
+													Add to Cart
+												</button>
+											</figure>
+											<figcaption>
+												<h3>Great travel at desert</h3>
+												<span>Sanchit Howdy</span>
+												<div class="item-price">₹1000.00</div>
+											</figcaption>
+										</div>
+									</div>
+
+									<div class="col-md-3">
+										<div class="product-item">
+											<figure class="product-style">
+												<img src="./images/pattachitra05.jpg" alt="Books" class="product-item">
+												<button class="add-to-cart" onclick="shareOnWhatsApp(this)"
+													data-name="Once upon a time" data-author="Klien Marry"
+													data-price="₹35.00"
+													data-image="https://yourdomain.com/images/portrait.jpg">
+													Add to Cart
+												</button>
+											</figure>
+											<figcaption>
+												<h3>Life among the pirates</h3>
+												<span>Armor Ramsey</span>
+												<div class="item-price">₹1000.00</div>
+											</figcaption>
+										</div>
+									</div>
+
+									<div class="col-md-3">
+										<div class="product-item">
+											<figure class="product-style">
+												<img src="./images/pattachitra02.jpg" alt="Books" class="product-item">
+												<button class="add-to-cart" onclick="shareOnWhatsApp(this)"
+													data-name="Once upon a time" data-author="Klien Marry"
+													data-price="₹35.00"
+													data-image="https://yourdomain.com/images/portrait.jpg">
+													Add to Cart
+												</button>
+											</figure>
+											<figcaption>
+												<h3>Simple way of piece life</h3>
+												<span>Armor Ramsey</span>
+												<div class="item-price">₹1000.00</div>
+											</figcaption>
+										</div>
+									</div>
+								</div>
+							</div>
+
+							<div id="adventure" data-tab-content>
+								<div class="row">
+									<div class="col-md-3">
+										<div class="product-item">
+											<figure class="product-style">
+												<img src="https://i0.wp.com/utkalikaodisha.com/wp-content/uploads/2024/01/6-3-6.jpg?resize=600%2C600&ssl=1"
+													alt="Books" class="product-item">
+												<button class="add-to-cart" onclick="shareOnWhatsApp(this)"
+													data-name="Once upon a time" data-author="Klien Marry"
+													data-price="₹35.00"
+													data-image="https://yourdomain.com/images/portrait.jpg">
+													Add to Cart
+												</button>
+											</figure>
+											<figcaption>
+												<h3>Life among the pirates</h3>
+												<span>Armor Ramsey</span>
+												<div class="item-price">₹1000.00</div>
+											</figcaption>
+										</div>
+									</div>
+
+									<div class="col-md-3">
+										<div class="product-item">
+											<figure class="product-style">
+												<img src="https://d2x02matzb08hy.cloudfront.net/img/home_decor/hero_image/781221883/Untitled__55_.jpg"
+													alt="Books" class="product-item">
+												<button class="add-to-cart" onclick="shareOnWhatsApp(this)"
+													data-name="Once upon a time" data-author="Klien Marry"
+													data-price="₹35.00"
+													data-image="https://yourdomain.com/images/portrait.jpg">
+													Add to Cart
+												</button>
+											</figure>
+											<figcaption>
+												<h3>Simple way of piece life</h3>
+												<span>Armor Ramsey</span>
+												<div class="item-price">₹1000.00</div>
+											</figcaption>
+										</div>
+									</div>
+									<div class="col-md-3">
+										<div class="product-item">
+											<figure class="product-style">
+												<img src="https://images.indianexpress.com/2024/02/Samll-handicrafts-and-souvenirs-are-popular-choices-among-tourists.jpeg"
+													alt="Books" class="product-item">
+												<button class="add-to-cart" onclick="shareOnWhatsApp(this)"
+													data-name="Once upon a time" data-author="Klien Marry"
+													data-price="₹35.00"
+													data-image="https://yourdomain.com/images/portrait.jpg">
+													Add to Cart
+												</button>
+											</figure>
+											<figcaption>
+												<h3>Simple way of piece life</h3>
+												<span>Armor Ramsey</span>
+												<div class="item-price">₹1000.00</div>
+											</figcaption>
+										</div>
+									</div>
+									<div class="col-md-3">
+										<div class="product-item">
+											<figure class="product-style">
+												<img src="https://media.assettype.com/outlooktraveller%2F2023-09%2F6144eff0-5af4-4a6d-af69-0f8169b5295d%2Fshutterstock_2149130201.jpg?w=640&auto=format%2Ccompress"
+													alt="Books" class="product-item">
+												<button class="add-to-cart" onclick="shareOnWhatsApp(this)"
+													data-name="Once upon a time" data-author="Klien Marry"
+													data-price="₹35.00"
+													data-image="https://yourdomain.com/images/portrait.jpg">
+													Add to Cart
+												</button>
+											</figure>
+											<figcaption>
+												<h3>Simple way of piece life</h3>
+												<span>Armor Ramsey</span>
+												<div class="item-price">₹1000.00</div>
+											</figcaption>
+										</div>
+									</div>
+								</div>
+							</div>
+
+							<div id="fictional" data-tab-content>
+								<div class="row">
+									<div class="col-md-3">
+										<div class="product-item">
+											<figure class="product-style">
+												<img src="./images/pattachitra10jpg.jpg" alt="Books"
+													class="product-item">
+												<button class="add-to-cart" onclick="shareOnWhatsApp(this)"
+													data-name="Once upon a time" data-author="Klien Marry"
+													data-price="₹35.00"
+													data-image="https://yourdomain.com/images/portrait.jpg">
+													Add to Cart
+												</button>
+											</figure>
+											<figcaption>
+												<h3>Life among the pirates</h3>
+												<span>Armor Ramsey</span>
+												<div class="item-price">₹1000.00</div>
+											</figcaption>
+										</div>
+									</div>
+									<div class="col-md-3">
+										<div class="product-item">
+											<figure class="product-style">
+												<img src="https://www.zineart.in/images/PTC/PTC018020.webp" alt="Books"
+													class="product-item">
+												<button class="add-to-cart" onclick="shareOnWhatsApp(this)"
+													data-name="Once upon a time" data-author="Klien Marry"
+													data-price="₹35.00"
+													data-image="https://yourdomain.com/images/portrait.jpg">
+													Add to Cart
+												</button>
+											</figure>
+											<figcaption>
+												<h3>Simple way of piece life</h3>
+												<span>Armor Ramsey</span>
+												<div class="item-price">₹1000.00</div>
+											</figcaption>
+										</div>
+									</div>
+									<div class="col-md-3">
+										<div class="product-item">
+											<figure class="product-style">
+												<img src="images/Palm-Leaf-Lord-Jagannath-Black-005_1800x1800.webp"
+													alt="Books" class="product-item">
+												<button class="add-to-cart" onclick="shareOnWhatsApp(this)"
+													data-name="Once upon a time" data-author="Klien Marry"
+													data-price="₹35.00"
+													data-image="https://yourdomain.com/images/portrait.jpg">
+													Add to Cart
+												</button>
+											</figure>
+											<figcaption>
+												<h3>Simple way of piece life</h3>
+												<span>Armor Ramsey</span>
+												<div class="item-price">₹1000.00</div>
+											</figcaption>
+										</div>
+									</div>
+								</div>
+							</div>
+
+						</div>
+
+					</div>
+					<!--inner-tabs-->
+					<div id="adventure" data-tab-content>
+						<div class="row">
+							<div class="col-md-3">
+								<div class="product-item">
+									<figure class="product-style">
+										<img src="https://i0.wp.com/utkalikaodisha.com/wp-content/uploads/2024/01/6-3-6.jpg?resize=600%2C600&ssl=1"
+											alt="Books" class="product-item">
+										<button class="add-to-cart" onclick="shareOnWhatsApp(this)"
+											data-name="Once upon a time" data-author="Klien Marry" data-price="₹35.00"
+											data-image="https://yourdomain.com/images/portrait.jpg">
+											Add to Cart
+										</button>
+									</figure>
+									<figcaption>
+										<h3>Life among the pirates</h3>
+										<span>Armor Ramsey</span>
+										<div class="item-price">₹1000.00</div>
+									</figcaption>
+								</div>
+							</div>
+
+							<div class="col-md-3">
+								<div class="product-item">
+									<figure class="product-style">
+										<img src="https://d2x02matzb08hy.cloudfront.net/img/home_decor/hero_image/781221883/Untitled__55_.jpg"
+											alt="Books" class="product-item">
+										<button class="add-to-cart" onclick="shareOnWhatsApp(this)"
+											data-name="Once upon a time" data-author="Klien Marry" data-price="₹35.00"
+											data-image="https://d2x02matzb08hy.cloudfront.net/img/home_decor/hero_image/781221883/Untitled__55_.jpg">
+											Add to Cart
+										</button>
+									</figure>
+									<figcaption>
+										<h3>Simple way of piece life</h3>
+										<span>Armor Ramsey</span>
+										<div class="item-price">₹1000.00</div>
+									</figcaption>
+								</div>
+							</div>
+							<div class="col-md-3">
+								<div class="product-item">
+									<figure class="product-style">
+										<img src="https://images.indianexpress.com/2024/02/Samll-handicrafts-and-souvenirs-are-popular-choices-among-tourists.jpeg"
+											alt="Books" class="product-item">
+										<button class="add-to-cart" onclick="shareOnWhatsApp(this)"
+											data-name="Once upon a time" data-author="Klien Marry" data-price="₹35.00"
+											data-image="https://yourdomain.com/images/portrait.jpg">
+											Add to Cart
+										</button>
+									</figure>
+									<figcaption>
+										<h3>Simple way of piece life</h3>
+										<span>Armor Ramsey</span>
+										<div class="item-price">₹1000.00</div>
+									</figcaption>
+								</div>
+							</div>
+							<div class="col-md-3">
+								<div class="product-item">
+									<figure class="product-style">
+										<img src="https://media.assettype.com/outlooktraveller%2F2023-09%2F6144eff0-5af4-4a6d-af69-0f8169b5295d%2Fshutterstock_2149130201.jpg?w=640&auto=format%2Ccompress"
+											alt="Books" class="product-item">
+										<button class="add-to-cart" onclick="shareOnWhatsApp(this)"
+											data-name="Once upon a time" data-author="Klien Marry" data-price="₹35.00"
+											data-image="https://yourdomain.com/images/portrait.jpg">
+											Add to Cart
+										</button>
+									</figure>
+									<figcaption>
+										<h3>Simple way of piece life</h3>
+										<span>Armor Ramsey</span>
+										<div class="item-price">₹1000.00</div>
+									</figcaption>
+								</div>
+							</div>
+						</div>
+					</div>
+
+					<div id="fictiona" data-tab-content>
+						<div class="row">
+							<div class="col-md-3">
+								<div class="product-item">
+									<figure class="product-style">
+										<img src="https://hitchki.in/wp-content/uploads/3b29bf13-e73b-4384-9057-9ea603afc644.jpeg"
+											alt="Books" class="product-item">
+										<button class="add-to-cart" onclick="shareOnWhatsApp(this)"
+											data-name="Once upon a time" data-author="Klien Marry" data-price="₹35.00"
+											data-image="https://yourdomain.com/images/portrait.jpg">
+											Add to Cart
+										</button>
+									</figure>
+									<figcaption>
+										<h3>Life among the pirates</h3>
+										<span>Armor Ramsey</span>
+										<div class="item-price">₹1000.00</div>
+									</figcaption>
+								</div>
+							</div>
+							<div class="col-md-3">
+								<div class="product-item">
+									<figure class="product-style">
+										<img src="https://barehand.in/wp-content/uploads/2023/02/nameplate.png"
+											alt="Books" class="product-item">
+										<button class="add-to-cart" onclick="shareOnWhatsApp(this)"
+											data-name="Once upon a time" data-author="Klien Marry" data-price="₹35.00"
+											data-image="https://yourdomain.com/images/portrait.jpg">
+											Add to Cart
+										</button>
+									</figure>
+									<figcaption>
+										<h3>Simple way of piece life</h3>
+										<span>Armor Ramsey</span>
+										<div class="item-price">₹1000.00</div>
+									</figcaption>
+								</div>
+							</div>
+							<div class="col-md-3">
+								<div class="product-item">
+									<figure class="product-style">
+										<img src="https://5.imimg.com/data5/ECOM/Default/2024/1/378161992/RX/FC/AR/85429637/handpainted-wooden-pattachitra-gajanan-vatika-house-and-office-door-custom-nameplates-nm12-1-500x500.png"
+											alt="Books" class="product-item">
+										<button class="add-to-cart" onclick="shareOnWhatsApp(this)"
+											data-name="Once upon a time" data-author="Klien Marry" data-price="₹35.00"
+											data-image="https://yourdomain.com/images/portrait.jpg">
+											Add to Cart
+										</button>
+									</figure>
+									<figcaption>
+										<h3>Simple way of piece life</h3>
+										<span>Armor Ramsey</span>
+										<div class="item-price">₹1000.00</div>
+									</figcaption>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+
+		<!-- Why Pattachitra?? -->
+		<section id="why-bimba" class="py-5 my-5 text-center">
+			<div class="container">
+				<h2 class="section-title4 divider  mb-4">Why Pattachitra??</h2>
+				<p class="section-description mx-auto">
+					We at Pattachitra have passionately curated an exquisite collection showcasing the timeless beauty
+					of
+					Pattachitra — one of India’s most intricate and ancient painting traditions. Rooted deeply in our
+					rich
+					cultural heritage, these masterpieces bring to life stories and motifs that have been preserved for
+					centuries.<br><br>
+					These stunning Pattachitra art pieces are sure to infuse a unique ethnic charm into contemporary
+					living
+					spaces, seamlessly blending tradition with modernity.
+				</p>
+			</div>
+			<div>
+				<div class="client-sec">
+					<h2 class="client-sec-child"> About Clients</h2>
+				</div>
+				<div class="client-section">
+					<div class="client-box">
+						<div class="child-box">
+							<div class="fix-box">
+								<h4>Dipanwita</h4>
+								<p>Switzerland</p>
+								<div class="rating">⭐⭐⭐⭐⭐</div>
+							</div>
+						</div>
+						<div class="circle"><img src="./images/11475225.jpg" alt="">
+						</div>
+					</div>
+					<div class="client-box">
+						<div class="child-box">
+							<div class="fix-box">
+								<h4>Satish Iyer</h4>
+								<p>Banglore</p>
+								<div class="rating">⭐⭐⭐⭐⭐</div>
+							</div>
+						</div>
+						<div class="circle"><img src="./images/9439678.jpg" alt="">
+						</div>
+					</div>
+					<div class="client-box">
+						<div class="child-box">
+							<div class="fix-box">
+								<h4>Sonia</h4>
+								<p>Punjabi USA
+								</p>
+								<div class="rating">⭐⭐⭐⭐⭐</div>
+
+							</div>
+						</div>
+						<div class="circle"><img src="./images/10496275.jpg" alt="">
+						</div>
+					</div>
+
+				</div>
+			</div>
+		</section>
+
+
+
+		<section id="special-offer" class="bookshelf pb-5 mb-5">
+
+			<div class="section-header align-center">
+				<div class="title grab">
+					<span>Grab your opportunity</span>
+				</div>
+				<h2 class="section-title section-title1">Best Sellers with offer</h2>
+			</div>
+
+			<div class="container">
+				<div class="row">
+					<div class="col-md-3">
+						<div class="product-item">
+							<figure class="product-style">
+								<img src="https://d2ma7w4w9grdob.cloudfront.net/media/450X450-31759Beautiful-Lord-Jagannath-Wall-Painting-wmfp123L-p-(1).jpg"
+									alt="Books" class="product-item">
+								<button class="add-to-cart" onclick="shareOnWhatsApp(this)"
+									data-name="Pattachitra painting for wall decore." data-author="pattachitra_Ashish"
+									data-price="₹30.00"
+									data-image="https://pbs.twimg.com/media/FBOsbNPVUAE0Bcr?format=jpg&name=large">
+									Add to Cart
+								</button>
+							</figure>
+							<figcaption>
+								<h3>Pattachitra painting for wall decore.</h3>
+								<span>Sanchit Howdy</span>
+								<div class="item-price">
+									<span class="prev-price">₹1500.00</span>₹1000.00
+								</div>
+						</div>
+					</div>
+
+					<div class="col-md-3">
+						<div class="product-item">
+							<figure class="product-style">
+								<img src="https://www.memeraki.com/cdn/shop/files/Maa-Durga-Tanjore-Painting-by-Sanjay-Tandekar-1815_800x.png?v=1726335771"
+									alt="Books" class="product-item">
+								<button class="add-to-cart" onclick="shareOnWhatsApp(this)"
+									data-name="Pattachitra painting for wall decore." data-author="pattachitra_Ashish"
+									data-price="₹30.00"
+									data-image="https://pbs.twimg.com/media/FBOsbNPVUAE0Bcr?format=jpg&name=large">
+									Add to Cart
+								</button>
+							</figure>
+							<figcaption>
+								<h3>Pattachitra painting for wall decore.</h3>
+								<span>Sanchit Howdy</span>
+								<div class="item-price">
+									<span class="prev-price">₹1500.00</span>₹1000.00
+								</div>
+						</div>
+					</div>
+
+
+
+					<div class="col-md-3">
+						<div class="product-item">
+							<figure class="product-style">
+								<img src="images/pattachitra11.jpg" alt="Books" class="product-item">
+								<button type="button" class="add-to-cart" data-product-tile="add-to-cart">Add to
+									Cart</button>
+							</figure>
+							<figcaption>
+								<h3>Lord Jagannath pattachitra painting</h3>
+								<span>Klien Marry</span>
+								<div class="item-price">
+									<span class="prev-price">₹1500.00</span>₹1000.00
+								</div>
+						</div>
+					</div>
+
+					<div class="col-md-3">
+						<div class="product-item">
+							<figure class="product-style">
+								<img src="images/pattachitra10jpg.jpg" alt="Books" class="product-item">
+								<button type="button" class="add-to-cart" data-product-tile="add-to-cart">Add to
+									Cart</button>
+							</figure>
+							<figcaption>
+								<h3>Lord Jagannath pattachitra painting</h3>
+								<span>Klien Marry</span>
+								<div class="item-price">
+									<span class="prev-price">₹1500.00</span>₹1000.00
+								</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+
+		<section id="latest-blog">
+			<div class="container">
+				<div class="row">
+					<div class="col-md-12">
+						<div class="container" style="position: relative;">
+							<h1 class="text-center mb-5 display-4" style="font-size: 45px;">Saree Section</h1>
+							<div class="row g-4 cards" id="cards"></div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+
+
+		<a href="https://wa.me/919337022296?text=Hi%20I%20am%20interested%20in%20your%20artworks"
+			class="custom-whatsapp-button" target="_blank" aria-label="Chat on WhatsApp">
+			<div class="pulse-ring"></div>
+			<img src="https://img.icons8.com/ios-filled/50/ffffff/whatsapp.png" alt="WhatsApp Icon">
+		</a>
+		<footer id="footer">
+			<div class="container">
+				<div class="row">
+
+					<div class="col-md-4">
+
+						<div class="footer-item">
+							<div class="company-brand">
+								<img style="width: 150px; scale: 1.5; height: 150px; object-fit: cover;"
+									src="./images/logo1.png" alt="logo" class="footer-logo">
+								<p>Bhubaneswar, India</p>
+								<p><strong>Phone: </strong>+919337022296</p>
+								<p><strong>Email:</strong>Ashishkumardas258@gmail.com</p>
+
+							</div>
+						</div>
+
+
+
+
+					</div>
+
+					<div class="col-md-2">
+
+						<div class="footer-menu">
+							<h5>Information</h5>
+							<ul class="menu-list">
+								<li class="menu-item">
+									<a href="about.html">About Us</a>
+								</li>
+								<li class="menu-item">
+									<a href="contact.html">Contact Us</a>
+								</li>
+								<li class="menu-item">
+									<a href="#">FAQs</a>
+								</li>
+								<li class="menu-item">
+									<a href="#">Privacy Policy</a>
+								</li>
+								<li class="menu-item">
+									<a href="#">Terms of Conditions</a>
+								</li>
+								<li class="menu-item">
+									<a href="#">Return Policy</a>
+								</li>
+								<li class="menu-item">
+									<a href="#">Blogs</a>
+								</li>
+							</ul>
+						</div>
+
+					</div>
+					<div class="col-md-2">
+
+						<div class="footer-menu">
+							<h5>Indian Art</h5>
+							<ul class="menu-list">
+								<li class="menu-item">
+									<a href="#">Pichwai</a>
+								</li>
+								<li class="menu-item">
+									<a href="#">Pattachitra</a>
+								</li>
+								<li class="menu-item">
+									<a href="#">Madhubani</a>
+								</li>
+								<li class="menu-item">
+									<a href="#">Kalamkari</a>
+								</li>
+								<li class="menu-item">
+									<a href="#">Gond</a>
+								</li>
+								<li class="menu-item">
+									<a href="#">Kalighat</a>
+								</li>
+								<li class="menu-item">
+									<a href="#">Classical Indian Art</a>
+								</li>
+								<li class="menu-item">
+									<a href="#">Yantra</a>
+								</li>
+							</ul>
+						</div>
+
+					</div>
+					<div class="col-md-2">
+
+						<div class="footer-menu">
+							<h4>Artists-International</h4>
+							<ul class="menu-list">
+								<li class="menu-item">
+									<a href="https://en.wikipedia.org/wiki/Vincent_van_Gogh">Vincent Van Gogh</a>
+								</li>
+								<li class="menu-item">
+									<a href="https://en.wikipedia.org/wiki/Kamisaka_Sekka">Kamisaka Sekka</a>
+								</li>
+								<li class="menu-item">
+									<a href="https://en.wikipedia.org/wiki/Paul_Gauguin">Paul Gauguin</a>
+								</li>
+								<li class="menu-item">
+									<a href="https://en.wikipedia.org/wiki/Henri_Rousseau">Henri Rousseau</a>
+								</li>
+								<li class="menu-item">
+									<a href="https://en.wikipedia.org/wiki/H._Lyman_Sa%C3%BFen">H. Lyman Sayen</a>
+								</li>
+								<li class="menu-item">
+									<a href="https://en.wikipedia.org/wiki/Georges_Seurat">Georges Seurat</a>
+								</li>
+								<li class="menu-item">
+									<a href="#">Petra Lidze</a>
+								</li>
+							</ul>
+						</div>
+
+					</div>
+					<div class="col-md-2">
+
+						<div class="footer-menu">
+							<h5>Artists-Indian</h5>
+							<ul class="menu-list">
+								<li class="menu-item">
+									<a href="https://en.wikipedia.org/wiki/Raja_Ravi_Varma">Raja Ravi Verma
+									</a>
+								</li>
+
+							</ul>
+						</div>
+
+					</div>
+
+				</div>
+				<!-- / row -->
+
+			</div>
+		</footer>
+
+		<div id="footer-bottom">
+			<div class="container">
+				<div class="row">
+					<div class="col-md-12">
+
+						<div class="copyright">
+							<div class="row">
+
+								<div class="col-md-6">
+									<p>© 2025 All rights reserved <a href="https://avyaktitech.com/"
+											target="_blank">Avyakti
+											Technnovations </a></p>
+								</div>
+
+								<div class="col-md-6">
+									<div class="social-links align-right">
+										<ul>
+											<li>
+												<a href="https://www.facebook.com/share/1YWwMyVpWP/" target="_blank"><i
+														class="fab fa-facebook-f"></i></a>
+											</li>
+											<li>
+												<a href="https://share.google/ZD2g91c77Dqr8Idou" target="_blank"><i
+														class="fab fa-twitter"></i></a>
+
+											</li>
+											<li>
+												<a href="http://www.youtube.com/@pattachitra_ashish5130"
+													target="_blank"><i class="fab fa-youtube"></i></a>
+											</li>
+											<li>
+												<a href="https://www.instagram.com/pattachitra_ashish?igsh=MTZmZ2Y5ZGllamhhcA=="
+													target="_blank"><i class="fab fa-instagram"></i></a>
+											</li>
+										</ul>
+									</div>
+								</div>
+
+							</div>
+						</div><!--grid-->
+
+					</div><!--footer-bottom-content-->
+				</div>
+			</div>
+		</div>
+
+		<script src="js/jquery-1.11.0.min.js"></script>
+		<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.bundle.min.js"
+			integrity="sha384-HwwvtgBNo3bZJJLYd8oVXjrBZt8cqVSpeBNS5n7C8IVInixGAoxmnlMuBnhbgrkm"
+			crossorigin="anonymous"></script>
+		<script src="js/plugins.js"></script>
+		<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+
+		<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+		<script src="js/script.js"></script>
+
+		<script>
+			const grid = document.querySelector(".grid");
+			const items = Array.from(grid.children);
+			let activeItem = grid.querySelector('.item[data-active="true"]');
+
+			// swap current item with new clicked item
+			function swapItems(clickedItem) {
+				if (clickedItem === activeItem) return;
+
+				// store sibling reference for repositioning
+				const activeNext = activeItem.nextElementSibling;
+
+				// re-order DOM nodes: move clicked to active's position, active to clicked's position
+				if (clickedItem === activeNext) {
+					// if clicked is immediately after active, just swap positions
+					grid.insertBefore(clickedItem, activeItem);
+				} else {
+					grid.insertBefore(activeItem, clickedItem);
+					grid.insertBefore(clickedItem, activeNext);
+				}
+
+				// update active state
+				activeItem.removeAttribute("data-active");
+				clickedItem.setAttribute("data-active", "true");
+				activeItem = clickedItem;
+			}
+
+			function handleClick(event) {
+				const clickedItem = event.target.closest(".item");
+				if (!clickedItem || clickedItem === activeItem) return;
+
+				if (document.startViewTransition) {
+					document.startViewTransition(() => swapItems(clickedItem));
+				} else {
+					// no transition for browsers that don't support viewTransition
+					swapItems(clickedItem);
+				}
+			}
+
+			items.forEach((item, index) => {
+				item.style.viewTransitionName = `item-${index}`;
+				item.addEventListener("click", handleClick);
+			});
+
+		</script>
+
+		<script>
+
+
+
+			function gsapAnimation() {
+				const tl = gsap.timeline({
+					scrollTrigger: {
+						trigger: ".container",
+						start: "-5% 50%",
+						end: "80% 50%",
+						//   markers: true,
+						scrub: true
+					}
+				});
+
+				tl.from(".col-md-4", {
+					y: 100,
+					opacity: 0,
+					stagger: 1,
+					duration: 0.5,
+					scale: 0.9
+				});
+			}
+			gsapAnimation();
+
+
+			const sareeData = [
+				{
+					title: "IndianVillèz",
+					description: "Grey Blue Phoda Kumbha Sambalpuri Cotton Tissue Saree",
+					price: "8,700",
+					Image: "./images/saree01.jpg",
+					hidImage: "./images/coverImage01.jpg",
+				},
+				{
+					title: "IndianVillèz",
+					description: "Grey Blue Phoda Kumbha Sambalpuri Cotton Tissue Saree",
+					price: "8,700",
+					Image: "./images/saree02.jpg",
+					hidImage: "./images/coverImage02.jpg",
+				},
+				//   {
+				//     title: "IndianVillèz",
+				//     description: "Grey Blue Phoda Kumbha Sambalpuri Cotton Tissue Saree",
+				//     price: "8,700",
+				//     Image: "https://svadeshy.in/wp-content/uploads/2023/06/IMG_20210828_175630_602-1.png",
+				//     hidImage: "https://priyaodisha.com/cdn/shop/products/handloom-patachitra-silk-saree-handloom-sareepattachitra-silk-priyadarshini-handloom-253068.jpg?v=1678860566&width=1080",
+				//   },
+				//   {
+				//     title: "IndianVillèz",
+				//     description: "Grey Blue Phoda Kumbha Sambalpuri Cotton Tissue Saree",
+				//     price: "8,700",
+				//     Image: "https://www.fabodisha.com/cdn/shop/products/image_a4c4ac27-f8fc-467d-864e-9d30abd29cd5.jpg?v=1648573239",
+				//     hidImage: "https://priyaodisha.com/cdn/shop/products/handloom-patachitra-silk-saree-handloom-sareepattachitra-silk-priyadarshini-handloom-253068.jpg?v=1678860566&width=1080",
+				//   },
+				// {
+				//     title: "IndianVillèz",
+				//     description: "Grey Blue Phoda Kumbha Sambalpuri Cotton Tissue Saree",
+				//     price: "8,700",
+				//     Image: "https://www.koskii.com/cdn/shop/files/koskii-pink-zariwork-softsilk-designer-saree-saus0038816_pink_1_1.jpg?v=1724145330&width=1800",
+				//     hidImage: "https://www.koskii.com/cdn/shop/files/koskii-pink-zariwork-softsilk-designer-saree-saus0038816_pink_1_9.jpg?v=1724145329&width=1800",
+				//   },
+				//   {
+				//     title: "IndianVillèz",
+				//     description: "Grey Blue Phoda Kumbha Sambalpuri Cotton Tissue Saree",
+				//     price: "8,700",
+				//     Image: "https://www.koskii.com/cdn/shop/files/catalog-image-saree.jpg?v=1743772650&width=1800",
+				//     hidImage: "https://www.koskii.com/cdn/shop/files/SAUS0043475_CREAM_TURQUOISE_BLUE_8_40d44bd7-a212-4253-9f22-7c55adfdabc9.jpg?v=1743772638&width=1800",
+				//   },
+				//   {
+				//     title: "IndianVillèz",
+				//     description: "Black Printed Art Silk Saree",
+				//     price: "8,700",
+				//     Image: "https://www.koskii.com/cdn/shop/files/SAUS004423_BLACK_9.jpg?v=1747807102&width=1800",
+				//     hidImage: "https://www.koskii.com/cdn/shop/files/SAUS004423_BLACK_15.jpg?v=1747807102&width=1800",
+				//   },
+			];
+
+
+
+			const cards = document.getElementById("cards");
+			let output = "";
+
+			sareeData.forEach((item) => {
+				output += `
+        <div class="col-md-4">
+          <div class="card shadow-sm h-100">
+            <div class="image-wrapper">
+              <img src="${item.Image}" class="card-img-top main-img" alt="Main Image">
+              <img src="${item.hidImage}" class="hover-img" alt="Hover Image">
+              <button class="btn btn-dark btn-sm  quick-view" onclick="shareOnWhatsApp('${item.title}', '${item.description}', 'Rs. ${item.price}', '${item.Image}')">Add to Card</button>
+			  
+            </div>
+            <div class="card-body text-center">
+              <h5 class="card-title fw-bold">${item.title}</h5>
+              <p class="card-text small text-muted">${item.description}</p>
+              <h6 class="text-danger fw-bold">Rs. ${item.price}</h6>
+			  
+            </div>
+          </div>
+        </div>
+      `
+			});
+
+
+
+			cards.innerHTML = output;
+
+			function shareOnWhatsApp(title, description, price, imageUrl) {
+				const phone = "919337022296"
+				const message = `🧵 *${title}*\n📝 ${description}\n💰 ${price}\n🖼 View: ${imageUrl}`;
+				const whatsappURL = `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
+				window.open(whatsappURL, '_blank');
+			}
+			const tl2 = gsap.timeline({
+				scrollTrigger: {
+					trigger: cards,
+					start: "-40% 50%",
+					end: "20% 50%",
+					//   markers: true,
+					scrub: true
+				}
+			});
+			tl2.from("#cards .col-md-4", {
+				y: 100,
+				opacity: 0,
+				stagger: 1,
+				duration: 0.5,
+				scale: 0.8
+			}, "anime");
+
+			tl2.from(".box", {
+				x: -500,
+				duration: 1
+			}, "anime")
+			tl2.to(".box", {
+				x: 130,
+				duration: 0.6
+			})
+
+
+			const tl3 = gsap.timeline({
+				scrollTrigger: {
+					trigger: ".client-sec",
+					start: "-40% 50%",
+					end: "90% 50%",
+					//   markers: true,
+					scrub: true
+				}
+			});
+			tl3.from(".box1", {
+				x: -500,
+				duration: 2
+			})
+			tl3.to(".box1", {
+				x: 135,
+				duration: 1
+			})
+
+		</script>
+		<script>
+			const heroSlides = document.querySelectorAll(".hero-slide");
+			const heroDotsContainer = document.querySelector(".hero-dots");
+			let currentHero = 0;
+
+			heroSlides.forEach((_, i) => {
+				const dot = document.createElement("span");
+				dot.addEventListener("click", () => changeSlide(i));
+				heroDotsContainer.appendChild(dot);
+			});
+
+			const heroDots = heroDotsContainer.querySelectorAll("span");
+
+			function changeSlide(i) {
+				heroSlides.forEach(s => s.classList.remove("active"));
+				heroDots.forEach(d => d.classList.remove("active"));
+
+				heroSlides[i].classList.add("active");
+				heroDots[i].classList.add("active");
+				currentHero = i;
+			}
+
+			// Initialize
+			changeSlide(0);
+		</script>
+
+</body>
+
+</html>

@@ -1,0 +1,112 @@
+
+
+.about-section {
+  padding: 60px 0;
+}
+.section-heading {
+  text-align: center;
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 40px;
+  position: relative;
+  display: inline-block;
+  padding-bottom: 10px;
+  color: #d67e00;
+}
+
+.section-heading::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 4px;
+  background-color: #d67e00;
+  border-radius: 2px;
+}
+
+
+.content-wrapper {
+  display: flex;
+  gap: 60px;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.content-column {
+  flex: 1 1 45%;
+  min-width: 300px;
+}
+
+.content-column h3 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  line-height: 1.2;
+  color: #222;
+}
+
+.content-column p {
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 25px;
+  color: #555;
+}
+
+.content-column ul {
+  list-style: disc inside;
+  margin-bottom: 30px;
+  color: #555;
+}
+
+.content-column ul li {
+  margin-bottom: 10px;
+}
+
+.social-icons {
+  display: flex;
+  gap: 20px;
+}
+
+.social-icons a {
+  font-size: 22px;
+  color: #d67e00;
+  transition: color 0.3s ease;
+}
+
+.social-icons a:hover {
+  color: #b06500;
+}
+
+
+.image1{
+width: 250px; height: 300px; object-fit: cover; position: absolute; top: 5%; left:20% ; rotate: -8deg; object-position: right;
+}
+.image2{
+    width: 250px; height: 300px; object-fit: cover;position: absolute; top: 5%; left:40% ; rotate: 8deg;
+}
+.image-column .image1,.image-column .image2{
+    transition: all ease-in-out 0.5s;
+}
+.image-column .image1:hover{
+    scale:1.2;
+    rotate:1deg;
+    z-index: 1;
+}
+.image-column .image2:hover{
+    scale:1.2;
+     rotate:1deg;
+
+}
+
+.content-wrapper{
+    width: 100%; display: flex;
+}
+
+@media (max-width: 768px) {
+    .image1{
+        left:-40%;
+    }
+}
